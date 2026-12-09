@@ -1,0 +1,129 @@
+year,month,origin_group,operating_model,freight_kt
+2024,1,China+HK,belly,6.8
+2024,2,China+HK,belly,6.8
+2024,3,China+HK,belly,8.1
+2024,4,China+HK,belly,8.7
+2024,5,China+HK,belly,10.2
+2024,6,China+HK,belly,9.2
+2024,7,China+HK,belly,8.0
+2024,8,China+HK,belly,7.7
+2024,9,China+HK,belly,7.8
+2024,10,China+HK,belly,10.1
+2024,11,China+HK,belly,10.5
+2024,12,China+HK,belly,10.7
+2025,1,China+HK,belly,8.5
+2025,2,China+HK,belly,7.5
+2025,3,China+HK,belly,10.3
+2025,4,China+HK,belly,9.3
+2025,5,China+HK,belly,11.5
+2025,6,China+HK,belly,11.0
+2025,7,China+HK,belly,10.3
+2025,8,China+HK,belly,9.4
+2025,9,China+HK,belly,10.0
+2025,10,China+HK,belly,12.5
+2025,11,China+HK,belly,12.2
+2025,12,China+HK,belly,12.0
+2026,1,China+HK,belly,9.9
+2026,2,China+HK,belly,10.0
+2026,3,China+HK,belly,11.3
+2026,4,China+HK,belly,11.7
+2026,5,China+HK,belly,12.5
+2026,6,China+HK,belly,12.2
+2026,7,China+HK,belly,11.0
+2026,8,China+HK,belly,10.2
+2024,1,China+HK,freighter,130.2
+2024,2,China+HK,freighter,104.1
+2024,3,China+HK,freighter,146.8
+2024,4,China+HK,freighter,143.0
+2024,5,China+HK,freighter,154.0
+2024,6,China+HK,freighter,149.2
+2024,7,China+HK,freighter,149.0
+2024,8,China+HK,freighter,152.7
+2024,9,China+HK,freighter,153.4
+2024,10,China+HK,freighter,162.5
+2024,11,China+HK,freighter,171.6
+2024,12,China+HK,freighter,161.0
+2025,1,China+HK,freighter,145.4
+2025,2,China+HK,freighter,98.4
+2025,3,China+HK,freighter,160.7
+2025,4,China+HK,freighter,153.9
+2025,5,China+HK,freighter,121.4
+2025,6,China+HK,freighter,130.7
+2025,7,China+HK,freighter,135.9
+2025,8,China+HK,freighter,131.3
+2025,9,China+HK,freighter,129.6
+2025,10,China+HK,freighter,143.2
+2025,11,China+HK,freighter,162.9
+2025,12,China+HK,freighter,153.9
+2026,1,China+HK,freighter,121.5
+2026,2,China+HK,freighter,104.5
+2026,3,China+HK,freighter,126.5
+2026,4,China+HK,freighter,132.0
+2026,5,China+HK,freighter,132.4
+2026,6,China+HK,freighter,139.0
+2026,7,China+HK,freighter,130.4
+2026,8,China+HK,freighter,126.6
+2024,1,Other Asia,belly,40.2
+2024,2,Other Asia,belly,41.0
+2024,3,Other Asia,belly,47.8
+2024,4,Other Asia,belly,46.5
+2024,5,Other Asia,belly,47.8
+2024,6,Other Asia,belly,47.4
+2024,7,Other Asia,belly,45.4
+2024,8,Other Asia,belly,45.0
+2024,9,Other Asia,belly,46.6
+2024,10,Other Asia,belly,50.4
+2024,11,Other Asia,belly,47.6
+2024,12,Other Asia,belly,51.5
+2025,1,Other Asia,belly,43.3
+2025,2,Other Asia,belly,36.4
+2025,3,Other Asia,belly,49.9
+2025,4,Other Asia,belly,46.9
+2025,5,Other Asia,belly,49.5
+2025,6,Other Asia,belly,45.2
+2025,7,Other Asia,belly,52.4
+2025,8,Other Asia,belly,51.0
+2025,9,Other Asia,belly,50.6
+2025,10,Other Asia,belly,55.5
+2025,11,Other Asia,belly,52.4
+2025,12,Other Asia,belly,57.2
+2026,1,Other Asia,belly,45.6
+2026,2,Other Asia,belly,43.5
+2026,3,Other Asia,belly,52.9
+2026,4,Other Asia,belly,54.6
+2026,5,Other Asia,belly,54.8
+2026,6,Other Asia,belly,54.4
+2026,7,Other Asia,belly,50.8
+2026,8,Other Asia,belly,51.0
+2024,1,Other Asia,freighter,96.0
+2024,2,Other Asia,freighter,80.5
+2024,3,Other Asia,freighter,100.6
+2024,4,Other Asia,freighter,97.4
+2024,5,Other Asia,freighter,99.5
+2024,6,Other Asia,freighter,100.7
+2024,7,Other Asia,freighter,103.6
+2024,8,Other Asia,freighter,104.2
+2024,9,Other Asia,freighter,105.7
+2024,10,Other Asia,freighter,113.3
+2024,11,Other Asia,freighter,110.6
+2024,12,Other Asia,freighter,107.0
+2025,1,Other Asia,freighter,98.2
+2025,2,Other Asia,freighter,76.7
+2025,3,Other Asia,freighter,108.3
+2025,4,Other Asia,freighter,102.2
+2025,5,Other Asia,freighter,92.5
+2025,6,Other Asia,freighter,103.4
+2025,7,Other Asia,freighter,105.8
+2025,8,Other Asia,freighter,108.6
+2025,9,Other Asia,freighter,107.4
+2025,10,Other Asia,freighter,112.3
+2025,11,Other Asia,freighter,116.8
+2025,12,Other Asia,freighter,114.3
+2026,1,Other Asia,freighter,104.7
+2026,2,Other Asia,freighter,90.9
+2026,3,Other Asia,freighter,109.4
+2026,4,Other Asia,freighter,93.1
+2026,5,Other Asia,freighter,94.7
+2026,6,Other Asia,freighter,123.2
+2026,7,Other Asia,freighter,99.4
+2026,8,Other Asia,freighter,120.6

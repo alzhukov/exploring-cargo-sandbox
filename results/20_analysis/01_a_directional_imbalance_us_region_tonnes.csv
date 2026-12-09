@@ -1,0 +1,36 @@
+year,partner_region,import_kt,export_kt,import_export_ratio
+2019,Africa,15.1,12.9,1.17
+2020,Africa,13.8,7.5,1.85
+2024,Africa,24.8,12.2,2.02
+2025,Africa,22.2,12.4,1.79
+2026,Africa,16.3,10.2,1.6
+2019,Asia-Pacific,2801.8,1392.1,2.01
+2020,Asia-Pacific,3163.2,1399.4,2.26
+2024,Asia-Pacific,3780.7,1293.8,2.92
+2025,Asia-Pacific,3724.7,1245.3,2.99
+2026,Asia-Pacific,2401.9,820.4,2.93
+2019,Europe,1747.6,1270.2,1.38
+2020,Europe,1359.0,1087.9,1.25
+2024,Europe,1846.5,1166.3,1.58
+2025,Europe,1882.1,1218.1,1.55
+2026,Europe,1258.6,789.9,1.59
+2019,Latin America,1162.4,793.9,1.46
+2020,Latin America,1119.6,750.1,1.49
+2024,Latin America,1348.0,1057.9,1.27
+2025,Latin America,1301.9,1020.3,1.28
+2026,Latin America,799.3,637.9,1.25
+2019,Middle East,227.1,288.5,0.79
+2020,Middle East,154.4,184.7,0.84
+2024,Middle East,219.2,220.5,0.99
+2025,Middle East,251.4,237.9,1.06
+2026,Middle East,133.0,134.9,0.99
+2019,North America,164.9,203.4,0.81
+2020,North America,168.0,221.3,0.76
+2024,North America,172.6,260.2,0.66
+2025,North America,147.2,244.7,0.6
+2026,North America,79.6,131.8,0.6
+2019,Other,0.2,1.5,0.14
+2020,Other,0.2,0.8,0.24
+2024,Other,0.2,0.7,0.27
+2025,Other,0.4,1.2,0.36
+2026,Other,0.5,1.2,0.38

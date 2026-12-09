@@ -1,0 +1,16 @@
+year,month,carrier,CARRIER_NAME,aircraft_config,service_class,operating_model,departures,freight_kt
+2025,11,5Y,Atlas Air Inc.,1,P,freighter,2564,169.4
+2019,3,PO,Polar Air Cargo Airways,1,P,freighter,428,39.0
+2019,2,PO,Polar Air Cargo Airways,1,P,freighter,345,27.4
+2020,12,UA,United Air Lines Inc.,1,P,preighter,1153,20.4
+2020,5,UA,United Air Lines Inc.,1,P,preighter,1303,20.1
+2020,11,UA,United Air Lines Inc.,1,P,preighter,1133,19.7
+2020,6,UA,United Air Lines Inc.,1,P,preighter,1263,19.4
+2020,8,UA,United Air Lines Inc.,1,P,preighter,1129,19.1
+2020,9,UA,United Air Lines Inc.,1,P,preighter,1156,19.0
+2020,7,UA,United Air Lines Inc.,1,P,preighter,1232,18.8
+2020,10,UA,United Air Lines Inc.,1,P,preighter,1075,18.0
+2020,4,UA,United Air Lines Inc.,1,P,preighter,799,12.4
+2026,3,5Y,Atlas Air Inc.,3,P,freighter,86,3.1
+2026,7,5Y,Atlas Air Inc.,3,P,freighter,79,3.0
+2026,6,5Y,Atlas Air Inc.,3,P,freighter,96,3.0
