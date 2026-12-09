@@ -14,7 +14,8 @@ OUT.mkdir(exist_ok=True)
 
 EAST, WEST = "#2a9d8f", "#e76f51"   # teal = APAC -> US, terracotta = US -> APAC
 PARTIAL_ALPHA = 0.45                # 2026 is Jan-Aug only
-SOURCE = "Source: US DOT / BTS T-100 Segment, all carriers. International flights to/from the US. 2026 = Jan-Aug."
+# Source (kept for the post text, not on the image): US DOT / BTS T-100 Segment, all carriers,
+# international flights to/from the US; 2026 = Jan-Aug; 2021-23 not loaded (dotted line).
 
 sns.set_theme(style="whitegrid", context="talk", font_scale=0.8)
 
@@ -54,9 +55,9 @@ fig, ax = plt.subplots(figsize=(10, 7), dpi=120)
 for x, (y, east, west) in zip(xs, tonnes):
     alpha = PARTIAL_ALPHA if y == 2026 else 1.0
     ax.bar(x - w / 2, east, w, color=EAST, alpha=alpha,
-           label="Asia-Pacific → US (eastbound)" if y == years[0] else None)
+           label="APAC → US (eastbound)" if y == years[0] else None)
     ax.bar(x + w / 2, west, w, color=WEST, alpha=alpha,
-           label="US → Asia-Pacific (westbound)" if y == years[0] else None)
+           label="US → APAC (westbound)" if y == years[0] else None)
     ax.text(x - w / 2, east + 0.05, f"{east:.1f}", ha="center", va="bottom", fontsize=11)
     ax.text(x + w / 2, west + 0.05, f"{west:.1f}", ha="center", va="bottom", fontsize=11)
     ax.text(x, max(r[1] for r in tonnes) * 1.12, f"{east / west:.1f} : 1",
@@ -64,19 +65,18 @@ for x, (y, east, west) in zip(xs, tonnes):
 ax.set_xticks(xs, [tick_label(y) for y in years])
 ax.set_ylim(0, max(r[1] for r in tonnes) * 1.22)
 ax.set_ylabel("Freight, million tonnes")
-ax.set_title("Air freight between the US and Asia-Pacific: eastbound vs westbound", loc="left")
+ax.set_title("Air freight between the US and APAC: eastbound vs westbound", loc="left")
 ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.13), ncol=2, frameon=False)
 ax.grid(axis="x", visible=False)
-fig.text(0.01, 0.01, SOURCE, fontsize=8.5, color="#555555")
-fig.tight_layout(rect=(0, 0.03, 1, 1))
+fig.tight_layout()
 fig.savefig(OUT / "01_transpacific_tonnes.png")
 
 # --- Chart 2: freighter weight load factor each way --------------------------
 years = [r[0] for r in lf]
 xs = x_positions(years, gap=0.3)
 fig, ax = plt.subplots(figsize=(10, 7), dpi=120)
-for idx, color, name in ((1, EAST, "Asia-Pacific → US (eastbound)"),
-                         (2, WEST, "US → Asia-Pacific (westbound)")):
+for idx, color, name in ((1, EAST, "APAC → US (eastbound)"),
+                         (2, WEST, "US → APAC (westbound)")):
     vals = [r[idx] for r in lf]
     pre = [(x, v) for x, y, v in zip(xs, years, vals) if y <= 2020]
     post = [(x, v) for x, y, v in zip(xs, years, vals) if y >= 2024]
@@ -92,7 +92,6 @@ ax.set_ylim(0, 100)
 ax.set_ylabel("Weight load factor, %")
 ax.set_title("Freighters only: weight load factor = (freight + mail) / payload", loc="left")
 ax.legend(loc="lower left", frameon=True)
-fig.text(0.01, 0.01, SOURCE + " Dotted line: 2021-23 not loaded.", fontsize=8.5, color="#555555")
-fig.tight_layout(rect=(0, 0.03, 1, 1))
+fig.tight_layout()
 fig.savefig(OUT / "02_freighter_load_factor.png")
 print(f"Saved to {OUT}")
