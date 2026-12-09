@@ -55,9 +55,9 @@ fig, ax = plt.subplots(figsize=(10, 7), dpi=120)
 for x, (y, east, west) in zip(xs, tonnes):
     alpha = PARTIAL_ALPHA if y == 2026 else 1.0
     ax.bar(x - w / 2, east, w, color=EAST, alpha=alpha,
-           label="APAC → US (eastbound)" if y == years[0] else None)
+           label="APAC -> US (eastbound)" if y == years[0] else None)
     ax.bar(x + w / 2, west, w, color=WEST, alpha=alpha,
-           label="US → APAC (westbound)" if y == years[0] else None)
+           label="US -> APAC (westbound)" if y == years[0] else None)
     ax.text(x - w / 2, east + 0.05, f"{east:.1f}", ha="center", va="bottom", fontsize=11)
     ax.text(x + w / 2, west + 0.05, f"{west:.1f}", ha="center", va="bottom", fontsize=11)
     ax.text(x, max(r[1] for r in tonnes) * 1.12, f"{east / west:.1f} : 1",
@@ -75,8 +75,8 @@ fig.savefig(OUT / "01_transpacific_tonnes.png")
 years = [r[0] for r in lf]
 xs = x_positions(years, gap=0.3)
 fig, ax = plt.subplots(figsize=(10, 7), dpi=120)
-for idx, color, name in ((1, EAST, "APAC → US (eastbound)"),
-                         (2, WEST, "US → APAC (westbound)")):
+for idx, color, name in ((1, EAST, "APAC -> US (eastbound)"),
+                         (2, WEST, "US -> APAC (westbound)")):
     vals = [r[idx] for r in lf]
     pre = [(x, v) for x, y, v in zip(xs, years, vals) if y <= 2020]
     post = [(x, v) for x, y, v in zip(xs, years, vals) if y >= 2024]
